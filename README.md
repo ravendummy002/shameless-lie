@@ -12,7 +12,7 @@ One line, the most shameless lie: I have read the terms and conditions, includin
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (76 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (71 characters, one line, deterministic).
 
 ---
 
